@@ -43,7 +43,7 @@
       }
     ],
     "uniqCompNum": 98,
-    "versionPublish": "6.0.1",
+    "versionPublish": "6.1.12",
     "imageResize": true,
     "favicon": false,
     "mbrsiteDomain": "avichand",
@@ -55,7 +55,6 @@
     "gdpr": false,
     "modified": "2022-05-21T18:52:45.922Z",
     "publishChangesOnly": true,
-    "screenshot": "screenshot.png",
     "usedWebp": false,
     "cookiesAlert": false
   },
